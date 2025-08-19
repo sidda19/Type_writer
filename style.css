@@ -1,0 +1,81 @@
+header {
+    display: flex;
+    justify-content: center;
+    align-items: center;  
+    flex-direction: column;
+}
+
+.header {
+    text-align: center;
+    margin: 15px 3px 0px;
+    color: rgb(10, 63, 236);
+}
+
+.toolbar {
+    display: flex;
+    flex-direction: row;   
+    align-items: center;   
+}
+button, select, input[type="text"],span.tip,.ghost{
+    width: 100%;
+    margin: 5px;
+    gap: 5px;
+    padding: 5px 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: transform .05s ease, background .2s ease, border-color .2s ease;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+}
+.group{
+    margin: 5px;
+    gap: 5px;
+}
+#themeBtn{
+    width: 10vw;
+} 
+
+button:hover { transform: translateY(-1px); }
+
+button:hover {
+    color: white;
+    background-color: rgb(43, 183, 226);
+    padding: 4px;
+}
+
+input[type="text"] { width: 260px; }
+
+.container{
+    width: 80%;
+    margin: 10px 30px;
+    padding: 5px 10px;
+    border-radius: 10px;
+    border: 1px solid rgb(220, 219, 219) ;
+
+}
+
+.title_box{
+    width: 100%;
+    padding: 2px 5px;
+    margin: 7px 5px;
+    border-width: 1px;
+    border-radius: 10px;
+    box-sizing: border-box;
+    border-bottom-width: 2px solid black;
+}
+textarea#editor {
+      width: 100%; 
+      height: 60vh; 
+      resize: vertical; 
+      padding: 1rem 1.25rem;
+      border: 0; 
+      outline: none; 
+      background: transparent; color: inherit; 
+      font-size: 20px;
+      line-height: 1.7; caret-color: var(--accent);
+}
+.footer{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
